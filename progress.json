@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-22T16:06:39.422Z",
+  "generated_at": "2026-11-23T03:49:33.345Z",
   "items": {
     "math:130": {
       "kind": "math",
@@ -33,6 +33,19 @@
       "path": "math/0015-matrix-decompositions-lu-and-qr",
       "first_solved_at": "2026-10-22T16:06:38.843Z",
       "last_pushed_at": "2026-10-22T16:06:38.843Z"
+    },
+    "lab:18": {
+      "kind": "lab",
+      "id": "18",
+      "title": "Train a Linear Regression Model",
+      "difficulty": "easy",
+      "category": "Regression",
+      "url": "https://www.deep-ml.com/labs/18",
+      "path": "labs/0018-train-a-linear-regression-model",
+      "first_solved_at": "2026-11-23T03:49:32.811Z",
+      "last_pushed_at": "2026-11-23T03:49:32.811Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
