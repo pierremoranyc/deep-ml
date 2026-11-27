@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T20:55:02.120Z",
+  "generated_at": "2026-11-27T21:54:14.749Z",
   "items": {
     "math:130": {
       "kind": "math",
@@ -57,6 +57,17 @@
       "path": "math/0030-ml-workflow-basics",
       "first_solved_at": "2026-11-27T20:55:01.393Z",
       "last_pushed_at": "2026-11-27T20:55:01.393Z"
+    },
+    "math:354": {
+      "kind": "math",
+      "id": "354",
+      "title": "Missing-Data Mechanisms: MCAR, MAR, NMAR and the Bias of Mean Imputation",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/354",
+      "path": "math/0354-missing-data-mechanisms-mcar-mar-nmar-and-the-bias-of-mean-imputation",
+      "first_solved_at": "2026-11-27T21:54:13.331Z",
+      "last_pushed_at": "2026-11-27T21:54:13.331Z"
     }
   }
 }
