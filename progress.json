@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T21:54:14.749Z",
+  "generated_at": "2026-12-21T01:40:52.981Z",
   "items": {
     "math:130": {
       "kind": "math",
@@ -68,6 +68,17 @@
       "path": "math/0354-missing-data-mechanisms-mcar-mar-nmar-and-the-bias-of-mean-imputation",
       "first_solved_at": "2026-11-27T21:54:13.331Z",
       "last_pushed_at": "2026-11-27T21:54:13.331Z"
+    },
+    "math:19": {
+      "kind": "math",
+      "id": "19",
+      "title": "Probability Fundamentals",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/19",
+      "path": "math/0019-probability-fundamentals",
+      "first_solved_at": "2026-12-21T01:40:52.328Z",
+      "last_pushed_at": "2026-12-21T01:40:52.328Z"
     }
   }
 }
