@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:40:52.981Z",
+  "generated_at": "2026-12-21T23:09:49.754Z",
   "items": {
     "math:130": {
       "kind": "math",
@@ -79,6 +79,17 @@
       "path": "math/0019-probability-fundamentals",
       "first_solved_at": "2026-12-21T01:40:52.328Z",
       "last_pushed_at": "2026-12-21T01:40:52.328Z"
+    },
+    "math:355": {
+      "kind": "math",
+      "id": "355",
+      "title": "Aleatoric vs Epistemic: Splitting Predictive Entropy into Expected Entropy and Mutual Information",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/355",
+      "path": "math/0355-aleatoric-vs-epistemic-splitting-predictive-entropy-into-expected-entropy-and-mutual-information",
+      "first_solved_at": "2026-12-21T23:09:49.040Z",
+      "last_pushed_at": "2026-12-21T23:09:49.040Z"
     }
   }
 }
