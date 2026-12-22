@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**14** solved · 0 problems · 1 labs · 13 math · 0 intuition
+**15** solved · 0 problems · 1 labs · 14 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-21 | [solution](math/0019-probability-fundamentals) |
 | [Why Minibatches: Gradient Variance vs Batch Size](https://www.deep-ml.com/math-problems/130) | easy | 2026-10-20 | [solution](math/0130-why-minibatches-gradient-variance-vs-batch-size) |
 | [Aleatoric vs Epistemic: Splitting Predictive Entropy into Expected Entropy and Mutual Information](https://www.deep-ml.com/math-problems/355) | medium | 2026-12-21 | [solution](math/0355-aleatoric-vs-epistemic-splitting-predictive-entropy-into-expected-entropy-and-mutual-information) |
+| [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-12-22 | [solution](math/0020-bayes-theorem) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-21 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
 | [Missing-Data Mechanisms: MCAR, MAR, NMAR and the Bias of Mean Imputation](https://www.deep-ml.com/math-problems/354) | medium | 2026-11-27 | [solution](math/0354-missing-data-mechanisms-mcar-mar-nmar-and-the-bias-of-mean-imputation) |
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-10-22 | [solution](math/0013-solving-linear-systems) |
