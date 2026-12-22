@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**13** solved · 0 problems · 1 labs · 12 math · 0 intuition
+**14** solved · 0 problems · 1 labs · 13 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -28,6 +28,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-21 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
 | [Missing-Data Mechanisms: MCAR, MAR, NMAR and the Bias of Mean Imputation](https://www.deep-ml.com/math-problems/354) | medium | 2026-11-27 | [solution](math/0354-missing-data-mechanisms-mcar-mar-nmar-and-the-bias-of-mean-imputation) |
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-10-22 | [solution](math/0013-solving-linear-systems) |
+| [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2026-12-22 | [solution](math/0028-bayesian-methods) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-10-22 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
 | [Probabilistic Models](https://www.deep-ml.com/math-problems/29) | hard | 2026-12-21 | [solution](math/0029-probabilistic-models) |
 
