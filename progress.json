@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:15:32.275Z",
+  "generated_at": "2026-12-24T23:42:15.899Z",
   "items": {
     "math:130": {
       "kind": "math",
@@ -178,6 +178,17 @@
       "path": "math/0021-common-distributions-i-bernoulli-binomial-uniform",
       "first_solved_at": "2026-12-24T23:15:31.174Z",
       "last_pushed_at": "2026-12-24T23:15:31.174Z"
+    },
+    "math:32": {
+      "kind": "math",
+      "id": "32",
+      "title": "Softmax and Cross-Entropy",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/32",
+      "path": "math/0032-softmax-and-cross-entropy",
+      "first_solved_at": "2026-12-24T23:42:15.143Z",
+      "last_pushed_at": "2026-12-24T23:42:15.143Z"
     }
   }
 }

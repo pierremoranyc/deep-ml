@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**16** solved · 0 problems · 1 labs · 15 math · 0 intuition
+**17** solved · 0 problems · 1 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -29,6 +29,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-12-24 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-21 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
 | [Missing-Data Mechanisms: MCAR, MAR, NMAR and the Bias of Mean Imputation](https://www.deep-ml.com/math-problems/354) | medium | 2026-11-27 | [solution](math/0354-missing-data-mechanisms-mcar-mar-nmar-and-the-bias-of-mean-imputation) |
+| [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-24 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-10-22 | [solution](math/0013-solving-linear-systems) |
 | [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2026-12-22 | [solution](math/0028-bayesian-methods) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-10-22 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
