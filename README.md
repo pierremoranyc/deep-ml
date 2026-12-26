@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**17** solved · 0 problems · 1 labs · 16 math · 0 intuition
+**18** solved · 0 problems · 1 labs · 17 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Aleatoric vs Epistemic: Splitting Predictive Entropy into Expected Entropy and Mutual Information](https://www.deep-ml.com/math-problems/355) | medium | 2026-12-21 | [solution](math/0355-aleatoric-vs-epistemic-splitting-predictive-entropy-into-expected-entropy-and-mutual-information) |
 | [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-12-22 | [solution](math/0020-bayes-theorem) |
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-12-24 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
+| [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-26 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-21 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
 | [Missing-Data Mechanisms: MCAR, MAR, NMAR and the Bias of Mean Imputation](https://www.deep-ml.com/math-problems/354) | medium | 2026-11-27 | [solution](math/0354-missing-data-mechanisms-mcar-mar-nmar-and-the-bias-of-mean-imputation) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-24 | [solution](math/0032-softmax-and-cross-entropy) |

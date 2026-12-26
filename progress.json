@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:42:15.899Z",
+  "generated_at": "2026-12-26T20:50:05.376Z",
   "items": {
     "math:130": {
       "kind": "math",
@@ -189,6 +189,17 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-12-24T23:42:15.143Z",
       "last_pushed_at": "2026-12-24T23:42:15.143Z"
+    },
+    "math:22": {
+      "kind": "math",
+      "id": "22",
+      "title": "Common Distributions II: Normal, Poisson, Exponential",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/22",
+      "path": "math/0022-common-distributions-ii-normal-poisson-exponential",
+      "first_solved_at": "2026-12-26T20:50:04.740Z",
+      "last_pushed_at": "2026-12-26T20:50:04.740Z"
     }
   }
 }
